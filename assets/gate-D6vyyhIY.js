@@ -1,0 +1,1 @@
+import{g as o,r as n,C as c,c as r}from"./CasesStep-CZSHJEsZ.js";import"./index-PhHR2Qea.js";import"./parts-imwdWcSc.js";const i=2;function p(){const s=o("de",{total:0,at5:0,at60:0,sensitiveAt5:""}),e=n().cases,a=c.filter(t=>r(t,e[t],s[t].variations.length)).length;return Math.max(0,i-a)}export{i as CASES_NEEDED,p as casesMissing};

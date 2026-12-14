@@ -1,0 +1,6 @@
+import{f as m,r as c,j as e,B as h,V as f}from"./index-PhHR2Qea.js";/**
+ * @license lucide-react v0.546.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const p=[["rect",{width:"14",height:"14",x:"8",y:"8",rx:"2",ry:"2",key:"17jyea"}],["path",{d:"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2",key:"zix9uf"}]],y=m("copy",p);function b({label:s,value:n,hint:r,copy:o,copied:i}){const[a,l]=c.useState(!1),d=c.useRef(null),t=c.useId(),x=async()=>{try{await navigator.clipboard.writeText(n),l(!0),window.setTimeout(()=>l(!1),2e3)}catch{d.current?.select()}};return e.jsxs("div",{children:[e.jsx("label",{htmlFor:t,className:"text-label mb-1.5 block text-muted",children:s}),e.jsxs("div",{className:"flex flex-col gap-2 sm:flex-row",children:[e.jsx("input",{ref:d,id:t,readOnly:!0,value:n,"aria-describedby":r?`${t}-hint`:void 0,onFocus:u=>u.target.select(),className:"text-code h-11 min-w-0 shrink-0 rounded-ctl border border-line-strong bg-raised px-3 text-ink sm:flex-1"}),e.jsx(h,{icon:a?f:y,onClick:x,className:"shrink-0 self-start","aria-label":`${o}: ${s}`,children:a?i:o}),e.jsx("span",{role:"status",className:"sr-only",children:a?`${i}: ${s}`:""})]}),r&&e.jsx("p",{id:`${t}-hint`,className:"text-small mt-1.5 text-muted",children:r})]})}export{b as C};
